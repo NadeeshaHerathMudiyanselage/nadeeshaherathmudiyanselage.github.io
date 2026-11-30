@@ -52,13 +52,13 @@ const posts = [
   },
   {
     title:"First Volunteer Experience at an International Conference in Finland",
-    date:"2025-04-25",
-    displayDate:"25 April 2025",
+    date:"2024-04-16",
+    displayDate:"16 April 2024",
     category:"Volunteer",
     tags:["volunteer", "research"],
     image: "blog/volunteer1.jpeg",
-    excerpt:"A short reflection on receiving the Finland Scholarship and how it supported my master's journey in Finland.",
-    url:"blog/finland-scholarship.html"
+    excerpt:"An exciting opportunity to contribute to an international academic event and connect with researchers from around the world.",
+    url:"blog/volunteer.html"
   },
   {
     title:"Started Studying for Master's Degree in Tampere University, Finland",
