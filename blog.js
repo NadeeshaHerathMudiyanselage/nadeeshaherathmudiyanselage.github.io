@@ -1,6 +1,36 @@
 
 const posts = [
   {
+    title:"First PhD Conference, Oral Presentation and Publication at CIKM'26",
+    date:"2026-01-05",
+    displayDate:"05 January 2026",
+    category:"Education",
+    tags:["education","research"],
+    image: "blog/doctoral-studies.jpeg",
+    excerpt:"A short reflection on beginning a doctoral research journey, adapting to a new academic environment, and building research direction step by step.",
+    url:"blog/phd-journey.html"
+  },
+  {
+    title:"First Presentation at SciDoc Symposium",
+    date:"2026-01-05",
+    displayDate:"05 January 2026",
+    category:"Education",
+    tags:["education","research"],
+    image: "blog/doctoral-studies.jpeg",
+    excerpt:"A short reflection on beginning a doctoral research journey, adapting to a new academic environment, and building research direction step by step.",
+    url:"blog/phd-journey.html"
+  },
+  {
+    title:"Representing Data Analytics and Cyber Security Research Group",
+    date:"2026-01-05",
+    displayDate:"05 January 2026",
+    category:"Education",
+    tags:["education","research"],
+    image: "blog/doctoral-studies.jpeg",
+    excerpt:"A short reflection on beginning a doctoral research journey, adapting to a new academic environment, and building research direction step by step.",
+    url:"blog/phd-journey.html"
+  },
+  {
     title:"Started Doctoral Studies at the University of Helsinki, Finland",
     date:"2026-01-05",
     displayDate:"05 January 2026",
