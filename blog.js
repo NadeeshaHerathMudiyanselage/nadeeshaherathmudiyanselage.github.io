@@ -116,7 +116,7 @@ const posts = [
     displayDate:"10 January 2020",
     category:"Award",
     tags:["award", "research"],
-    image: "blog/myfirstresearchaward1.png",
+    image: "blog/myfirstresearchaward1.jpeg",
     excerpt:" Receiving my first Best Oral Presentation Award at ICEMS 2020, recognising my research on thermal comfort and climate regionalisation in Sri Lanka.",
     url:"blog/firstresearchaward.html"
   },
