@@ -126,7 +126,7 @@ const posts = [
     displayDate:"22 March 2019",
     category:"Research",
     tags:["research"],
-    image: "blog/myfirstpublication1.jpeg",
+    image: "blog/myfirstpublication1.png",
     excerpt:"My first research abstract publication, marking the beginning of my research journey in mathematical optimisation and operations research.",
     url:"blog/firstPublication.html"
   },
