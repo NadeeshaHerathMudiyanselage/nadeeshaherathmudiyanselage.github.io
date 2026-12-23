@@ -122,13 +122,13 @@ const posts = [
   },
   {
     title:"My First Publication",
-    date:"2020-03-10",
-    displayDate:"10 March 2020",
+    date:"2019-03-22",
+    displayDate:"22 March 2019",
     category:"Research",
     tags:["research"],
-    image: "blog/doctoral-studies.jpeg",
-    excerpt:"A short reflection on receiving the Finland Scholarship and how it supported my master's journey in Finland.",
-    url:"blog/finland-scholarship.html"
+    image: "blog/myfirstpublication1.jpeg",
+    excerpt:"My first research abstract publication, marking the beginning of my research journey in mathematical optimisation and operations research.",
+    url:"blog/firstPublication.html"
   },
   // {
   //   title:"From Master's Thesis to Doctoral Research",
