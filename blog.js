@@ -112,13 +112,13 @@ const posts = [
   },
   {
     title:"Winning My First Research Presentation Award",
-    date:"2020-03-10",
-    displayDate:"10 March 2020",
+    date:"2020-01-10",
+    displayDate:"10 January 2020",
     category:"Award",
     tags:["award", "research"],
-    image: "blog/doctoral-studies.jpeg",
-    excerpt:"A short reflection on receiving the Finland Scholarship and how it supported my master's journey in Finland.",
-    url:"blog/finland-scholarship.html"
+    image: "blog/myfirstresearchaward1.png",
+    excerpt:" Receiving my first Best Oral Presentation Award at ICEMS 2020, recognising my research on thermal comfort and climate regionalisation in Sri Lanka.",
+    url:"blog/firstresearchaward.html"
   },
   {
     title:"My First Publication",
