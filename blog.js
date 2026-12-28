@@ -106,7 +106,7 @@ const posts = [
     displayDate:"10 March 2020",
     category:"Employment",
     tags:["employment"],
-    image: "blog/doctoral-studies.jpeg",
+    image: "blog/temporarydemo1.jpeg",
     excerpt:"A short reflection on receiving the Finland Scholarship and how it supported my master's journey in Finland.",
     url:"blog/finland-scholarship.html"
   },
