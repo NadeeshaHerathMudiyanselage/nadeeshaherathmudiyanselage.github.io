@@ -96,7 +96,7 @@ const posts = [
     displayDate:"24 February 2022",
     category:"Education",
     tags:["education"],
-    image: "blog/doctoral-studies.jpeg",
+    image: "blog/bscgraduation1.jpeg",
     excerpt:"A short reflection on receiving the Finland Scholarship and how it supported my master's journey in Finland.",
     url:"blog/finland-scholarship.html"
   },
